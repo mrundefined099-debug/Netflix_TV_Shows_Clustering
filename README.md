@@ -28,7 +28,8 @@ The goal is to group similar TV Shows without predefined labels and understand t
 
 **File:** `data/Netflix_titles.csv`
 
-- [View a 100-row data preview](netflix_titles_preview.csv) (the full CSV is too large for GitHub's file preview).
+- [Explore the dataset preview](DATA_PREVIEW.md)
+- [Download the 100-row sample CSV](netflix_titles_preview.csv)
 - Original records: 7,787
 - Columns: 12
 - Movies: 5,377
